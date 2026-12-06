@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:27:56.816Z",
+  "updatedAt": "2026-12-06T18:09:25.570Z",
   "schedule": {
     "Monday": [
       {
@@ -854,7 +854,7 @@
       {
         "page": "https://www.aniquim.com.br/anime/the-seven-knights-of-the-marronnier-kingdom/24854",
         "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F24854%2Flarge-446d1653e51c.webp&w=3840&q=75",
-        "time": "12:00",
+        "time": null,
         "episodio_atual": "11",
         "tags_generos": "Fantasia, Comédia, Romance",
         "titulo": "Marronnier Oukoku no Shichinin no Kishi",
