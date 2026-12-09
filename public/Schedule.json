@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:45:52.126Z",
+  "updatedAt": "2026-12-09T22:07:39.020Z",
   "schedule": {
     "Monday": [
       {
@@ -483,16 +483,16 @@
         "local_image_path": "imagens_animes\\Welsh & Shedar.jpg"
       },
       {
-        "page": "https://www.aniquim.com.br/anime/diarios-de-uma-apotecaria-o-filme/16422",
+        "page": "https://www.aniquim.com.br/anime/diarios-de-uma-apotecaria-o-tesouro-da-falecida-dama/16422",
         "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F16422%2Flarge-20e5edbe4516.webp&w=3840&q=75",
         "time": "21:00",
         "episodio_atual": null,
         "tags_generos": "Drama, Comédia, Romance",
         "titulo": "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
-        "titulo_en": "Diários de uma Apotecária - O Filme",
+        "titulo_en": "Diários de uma Apotecária: O Tesouro da Falecida Dama",
         "titulo_jp": "劇場版 薬屋のひとりごと 亡妃の秘宝",
         "plataformas": [],
-        "local_image_path": "imagens_animes\\Diários de uma Apotecária - O Filme.jpg"
+        "local_image_path": "imagens_animes\\Diários de uma Apotecária O Tesouro da Falecida Dama.jpg"
       }
     ],
     "Friday": [
