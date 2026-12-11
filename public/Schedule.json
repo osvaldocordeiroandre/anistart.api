@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:24:45.704Z",
+  "updatedAt": "2026-12-11T02:53:34.001Z",
   "schedule": {
     "Monday": [
       {
@@ -285,7 +285,7 @@
       {
         "page": "https://www.aniquim.com.br/anime/guerreiras-magicas-de-rayearth-2026/15897",
         "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F15897%2Flarge-11ad35bdda51.webp&w=3840&q=75",
-        "time": "12:15",
+        "time": "5 jan",
         "episodio_atual": "11",
         "tags_generos": "Fantasia, Aventura",
         "titulo": "Magic Knight Rayearth (2026)",
@@ -481,18 +481,6 @@
           }
         ],
         "local_image_path": "imagens_animes\\Welsh & Shedar.jpg"
-      },
-      {
-        "page": "https://www.aniquim.com.br/anime/diarios-de-uma-apotecaria-o-tesouro-da-falecida-dama/16422",
-        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F16422%2Flarge-20e5edbe4516.webp&w=3840&q=75",
-        "time": "21:00",
-        "episodio_atual": null,
-        "tags_generos": "Drama, Comédia, Romance",
-        "titulo": "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
-        "titulo_en": "Diários de uma Apotecária: O Tesouro da Falecida Dama",
-        "titulo_jp": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-        "plataformas": [],
-        "local_image_path": "imagens_animes\\Diários de uma Apotecária O Tesouro da Falecida Dama.jpg"
       }
     ],
     "Friday": [
@@ -513,6 +501,18 @@
           }
         ],
         "local_image_path": "imagens_animes\\A Série Pokémon Horizontes.jpg"
+      },
+      {
+        "page": "https://www.aniquim.com.br/anime/diarios-de-uma-apotecaria-o-tesouro-da-falecida-dama/16422",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F16422%2Flarge-20e5edbe4516.webp&w=3840&q=75",
+        "time": "07:00",
+        "episodio_atual": null,
+        "tags_generos": "Drama, Comédia, Romance",
+        "titulo": "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
+        "titulo_en": "Diários de uma Apotecária: O Tesouro da Falecida Dama",
+        "titulo_jp": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+        "plataformas": [],
+        "local_image_path": "imagens_animes\\Diários de uma Apotecária O Tesouro da Falecida Dama.jpg"
       },
       {
         "page": "https://www.aniquim.com.br/anime/beyblade-x/21813",
@@ -973,7 +973,7 @@
       },
       {
         "page": "https://www.aniquim.com.br/anime/magic-repo-man/9389",
-        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F9389%2Flarge-45c414fef9a1.webp&w=3840&q=75",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F9389%2Flarge-03cdc0ba0cdf.webp&w=3840&q=75",
         "time": "15:00",
         "episodio_atual": "11",
         "tags_generos": "Ação, Fantasia, Aventura",
