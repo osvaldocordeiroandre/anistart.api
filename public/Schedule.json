@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:53:19.341Z",
+  "updatedAt": "2026-12-26T21:27:23.039Z",
   "schedule": {
     "Monday": [
       {
@@ -272,18 +272,6 @@
           }
         ],
         "local_image_path": "imagens_animes\\Shin Oishinbo.jpg"
-      },
-      {
-        "page": "https://www.aniquim.com.br/anime/ghost-meets-gal/25041",
-        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F25041%2Flarge-8f21fa4d3fc2.webp&w=3840&q=75",
-        "time": "20:00",
-        "episodio_atual": "15",
-        "tags_generos": "Fantasia, Comédia",
-        "titulo": "Ghost Meets Gal!",
-        "titulo_en": "Ghost Meets Gal!",
-        "titulo_jp": "ごーすと・みーつ・ぎゃる！",
-        "plataformas": [],
-        "local_image_path": "imagens_animes\\Ghost Meets Gal!.jpg"
       },
       {
         "page": "https://www.aniquim.com.br/anime/keroro/12587",
