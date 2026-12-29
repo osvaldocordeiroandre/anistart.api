@@ -1,24 +1,60 @@
 {
-  "updatedAt": "2026-12-28T10:26:10.005Z",
+  "updatedAt": "2026-12-29T03:36:33.800Z",
   "schedule": {
     "Monday": [
       {
-        "page": "https://www.aniquim.com.br/anime/psyren/8642",
-        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F8642%2Flarge-91cc62fe2812.webp&w=3840&q=75",
-        "time": "11:30",
-        "episodio_atual": "10",
-        "tags_generos": "Ação, Ficção Científica, Suspense",
-        "titulo": "Psyren",
-        "titulo_en": "Psyren",
-        "titulo_jp": "PSYЯEN -サイレン-",
+        "page": "https://www.aniquim.com.br/anime/the-diary-of-a-middle-aged-sages-carefree-life-in-another-world/23047",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F23047%2Flarge-e849831767d9.webp&w=3840&q=75",
+        "time": "09:30",
+        "episodio_atual": "1",
+        "tags_generos": "Ação, Fantasia, Comédia",
+        "titulo": "Around 40 Kenja no Isekai Seikatsu Nikki",
+        "titulo_en": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
+        "titulo_jp": "アラフォー賢者の異世界生活日記",
         "plataformas": [
           {
             "nome": "Crunchyroll",
-            "link_streaming": "https://www.crunchyroll.com/pt-br/series/GT00371866",
+            "link_streaming": "https://www.crunchyroll.com/pt-br",
             "icone_svg": "<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" class=\"size-7 rounded-full\"><title>Crunchyroll (BR)</title><rect width=\"100\" height=\"100\" fill=\"#F1E6C6\"></rect><path fill=\"#FF6600\" d=\"M95.861,43.517c-7.059-44.746-67.18-53.838-87.55-13.491c-14.094,28.783,5.422,62.6,37.287,65.569c-0.246,0.138,11.835,0.216,5.657-0.32c-2.384-0.191-5.999-0.995-8.814-1.959C6.051,80.491,6.181,30.216,42.617,17.612c23.974-8.48,50.92,8.586,53.287,33.766c0.096,1.138,0.173,1.413,0.319,1.15C96.493,52.047,96.261,46.285,95.861,43.517z\"></path><path fill=\"#FF6600\" d=\"M88.716,53.078c-8.249,8.928-23.788,3.74-25.163-8.21c-0.951-6.583,3.482-13.149,9.804-15.499C26.439,7.838,3.291,82.524,55.402,89.897C76.571,91.661,93.966,72.754,90.013,52C89.961,51.915,89.377,52.4,88.716,53.078z\"></path></svg>"
           }
         ],
-        "local_image_path": "imagens_animes\\Psyren.jpg"
+        "local_image_path": "imagens_animes\\The Diary of a Middle-Aged Sage's Carefree Life in Another World.jpg"
+      },
+      {
+        "page": "https://www.aniquim.com.br/anime/welcome-to-demon-school-iruma-kun-irumafia-edition/20478",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F20478%2Flarge-520e34e9f704.webp&w=3840&q=75",
+        "time": "11:00",
+        "episodio_atual": "1",
+        "tags_generos": "Fantasia",
+        "titulo": "Mairimashita! Iruma-kun: If Episode of Mafia",
+        "titulo_en": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+        "titulo_jp": "魔入りました!入間くん if Episode of 魔フィア",
+        "plataformas": [
+          {
+            "nome": "Crunchyroll",
+            "link_streaming": "https://www.crunchyroll.com/pt-br",
+            "icone_svg": "<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" class=\"size-7 rounded-full\"><title>Crunchyroll (BR)</title><rect width=\"100\" height=\"100\" fill=\"#F1E6C6\"></rect><path fill=\"#FF6600\" d=\"M95.861,43.517c-7.059-44.746-67.18-53.838-87.55-13.491c-14.094,28.783,5.422,62.6,37.287,65.569c-0.246,0.138,11.835,0.216,5.657-0.32c-2.384-0.191-5.999-0.995-8.814-1.959C6.051,80.491,6.181,30.216,42.617,17.612c23.974-8.48,50.92,8.586,53.287,33.766c0.096,1.138,0.173,1.413,0.319,1.15C96.493,52.047,96.261,46.285,95.861,43.517z\"></path><path fill=\"#FF6600\" d=\"M88.716,53.078c-8.249,8.928-23.788,3.74-25.163-8.21c-0.951-6.583,3.482-13.149,9.804-15.499C26.439,7.838,3.291,82.524,55.402,89.897C76.571,91.661,93.966,72.754,90.013,52C89.961,51.915,89.377,52.4,88.716,53.078z\"></path></svg>"
+          }
+        ],
+        "local_image_path": "imagens_animes\\Welcome to Demon School! Iruma-kun IruMafia Edition.jpg"
+      },
+      {
+        "page": "https://www.aniquim.com.br/anime/i-lost-my-adventurers-license-but-its-fine-because-i-have-an-adorable-daughter-now/2655",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F2655%2Flarge-00f86b58b921.webp&w=3840&q=75",
+        "time": "12:00",
+        "episodio_atual": "1",
+        "tags_generos": "Ação, Fantasia, Aventura",
+        "titulo": "Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru",
+        "titulo_en": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+        "titulo_jp": "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する",
+        "plataformas": [
+          {
+            "nome": "Crunchyroll",
+            "link_streaming": "https://www.crunchyroll.com/pt-br",
+            "icone_svg": "<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" class=\"size-7 rounded-full\"><title>Crunchyroll (BR)</title><rect width=\"100\" height=\"100\" fill=\"#F1E6C6\"></rect><path fill=\"#FF6600\" d=\"M95.861,43.517c-7.059-44.746-67.18-53.838-87.55-13.491c-14.094,28.783,5.422,62.6,37.287,65.569c-0.246,0.138,11.835,0.216,5.657-0.32c-2.384-0.191-5.999-0.995-8.814-1.959C6.051,80.491,6.181,30.216,42.617,17.612c23.974-8.48,50.92,8.586,53.287,33.766c0.096,1.138,0.173,1.413,0.319,1.15C96.493,52.047,96.261,46.285,95.861,43.517z\"></path><path fill=\"#FF6600\" d=\"M88.716,53.078c-8.249,8.928-23.788,3.74-25.163-8.21c-0.951-6.583,3.482-13.149,9.804-15.499C26.439,7.838,3.291,82.524,55.402,89.897C76.571,91.661,93.966,72.754,90.013,52C89.961,51.915,89.377,52.4,88.716,53.078z\"></path></svg>"
+          }
+        ],
+        "local_image_path": "imagens_animes\\I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now.jpg"
       }
     ],
     "Tuesday": [
