@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:43:30.505Z",
+  "updatedAt": "2026-12-30T07:22:32.087Z",
   "schedule": {
     "Monday": [
       {
@@ -59,21 +59,9 @@
     ],
     "Tuesday": [
       {
-        "page": "https://www.aniquim.com.br/anime/mera-death-the-strange-love-between-me-and-the-reaper/25100",
-        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F25100%2Flarge-88321fb2eb28.webp&w=3840&q=75",
-        "time": "08:00",
-        "episodio_atual": "2",
-        "tags_generos": "Fantasia",
-        "titulo": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
-        "titulo_en": "Mera × Death: The Strange Love Between Me and the Reaper",
-        "titulo_jp": "モンスターストライク メラ×デス 死神と僕の異常な恋",
-        "plataformas": [],
-        "local_image_path": "imagens_animes\\Mera × Death The Strange Love Between Me and the Reaper.jpg"
-      },
-      {
         "page": "https://www.aniquim.com.br/anime/nia-liston-the-merciless-maiden/4998",
         "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F4998%2Flarge-ab0ffa7c0fcc.webp&w=3840&q=75",
-        "time": "4 jan.",
+        "time": "10:00",
         "episodio_atual": "13",
         "tags_generos": "Ação, Fantasia",
         "titulo": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
@@ -83,27 +71,57 @@
         "local_image_path": "imagens_animes\\Nia Liston The Merciless Maiden.jpg"
       },
       {
-        "page": "https://www.aniquim.com.br/anime/battle-spirits-re-zekkai-no-ku/9753",
-        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F9753%2Flarge-87772eb215ac.webp&w=3840&q=75",
-        "time": "11:30",
-        "episodio_atual": "12",
-        "tags_generos": "Ação, Fantasia",
-        "titulo": "Battle Spirits [Re] Zekkai no Kuu",
-        "titulo_en": "Battle Spirits [Re] Zekkai no Ku",
-        "titulo_jp": "Battle Spirits [Re] 絶界の空",
+        "page": "https://www.aniquim.com.br/anime/mera-death-the-strange-love-between-me-and-the-reaper/25100",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F25100%2Flarge-88321fb2eb28.webp&w=3840&q=75",
+        "time": "18 jan.",
+        "episodio_atual": "3",
+        "tags_generos": "Fantasia",
+        "titulo": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+        "titulo_en": "Mera × Death: The Strange Love Between Me and the Reaper",
+        "titulo_jp": "モンスターストライク メラ×デス 死神と僕の異常な恋",
+        "plataformas": [],
+        "local_image_path": "imagens_animes\\Mera × Death The Strange Love Between Me and the Reaper.jpg"
+      },
+      {
+        "page": "https://www.aniquim.com.br/anime/marriagetoxin-2a-temporada/24980",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F24980%2Flarge-a7c61de5efc2.webp&w=3840&q=75",
+        "time": "11:00",
+        "episodio_atual": "1",
+        "tags_generos": "Ação, Comédia, Romance",
+        "titulo": "Marriagetoxin 2nd Season",
+        "titulo_en": "Marriagetoxin - 2ª Temporada",
+        "titulo_jp": "マリッジトキシン 第2期",
         "plataformas": [
           {
             "nome": "Crunchyroll",
-            "link_streaming": "https://www.crunchyroll.com/pt-br/series/GT00385703",
+            "link_streaming": "https://www.crunchyroll.com/pt-br/series/GT00371857",
             "icone_svg": "<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" class=\"size-7 rounded-full\"><title>Crunchyroll (BR)</title><rect width=\"100\" height=\"100\" fill=\"#F1E6C6\"></rect><path fill=\"#FF6600\" d=\"M95.861,43.517c-7.059-44.746-67.18-53.838-87.55-13.491c-14.094,28.783,5.422,62.6,37.287,65.569c-0.246,0.138,11.835,0.216,5.657-0.32c-2.384-0.191-5.999-0.995-8.814-1.959C6.051,80.491,6.181,30.216,42.617,17.612c23.974-8.48,50.92,8.586,53.287,33.766c0.096,1.138,0.173,1.413,0.319,1.15C96.493,52.047,96.261,46.285,95.861,43.517z\"></path><path fill=\"#FF6600\" d=\"M88.716,53.078c-8.249,8.928-23.788,3.74-25.163-8.21c-0.951-6.583,3.482-13.149,9.804-15.499C26.439,7.838,3.291,82.524,55.402,89.897C76.571,91.661,93.966,72.754,90.013,52C89.961,51.915,89.377,52.4,88.716,53.078z\"></path></svg>"
           }
         ],
-        "local_image_path": "imagens_animes\\Battle Spirits [Re] Zekkai no Ku.jpg"
+        "local_image_path": "imagens_animes\\Marriagetoxin - 2ª Temporada.jpg"
+      },
+      {
+        "page": "https://www.aniquim.com.br/anime/tales-of-matsurika-the-girl-who-never-forgets/18103",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F18103%2Flarge-41ac0ed702eb.webp&w=3840&q=75",
+        "time": "11:00",
+        "episodio_atual": "1",
+        "tags_generos": "Fantasia, Drama, Romance",
+        "titulo": "Matsurika Kanriden",
+        "titulo_en": "Tales of Matsurika: The Girl Who Never Forgets",
+        "titulo_jp": "茉莉花官吏伝",
+        "plataformas": [
+          {
+            "nome": "Crunchyroll",
+            "link_streaming": "https://www.crunchyroll.com/pt-br",
+            "icone_svg": "<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" class=\"size-7 rounded-full\"><title>Crunchyroll (BR)</title><rect width=\"100\" height=\"100\" fill=\"#F1E6C6\"></rect><path fill=\"#FF6600\" d=\"M95.861,43.517c-7.059-44.746-67.18-53.838-87.55-13.491c-14.094,28.783,5.422,62.6,37.287,65.569c-0.246,0.138,11.835,0.216,5.657-0.32c-2.384-0.191-5.999-0.995-8.814-1.959C6.051,80.491,6.181,30.216,42.617,17.612c23.974-8.48,50.92,8.586,53.287,33.766c0.096,1.138,0.173,1.413,0.319,1.15C96.493,52.047,96.261,46.285,95.861,43.517z\"></path><path fill=\"#FF6600\" d=\"M88.716,53.078c-8.249,8.928-23.788,3.74-25.163-8.21c-0.951-6.583,3.482-13.149,9.804-15.499C26.439,7.838,3.291,82.524,55.402,89.897C76.571,91.661,93.966,72.754,90.013,52C89.961,51.915,89.377,52.4,88.716,53.078z\"></path></svg>"
+          }
+        ],
+        "local_image_path": "imagens_animes\\Tales of Matsurika The Girl Who Never Forgets.jpg"
       },
       {
         "page": "https://www.aniquim.com.br/anime/suikoden-o-anime/3970",
         "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F3970%2Flarge-a95a1e65c6a1.webp&w=3840&q=75",
-        "time": "4 jan.",
+        "time": "11:30",
         "episodio_atual": "13",
         "tags_generos": "Ação, Fantasia, Drama",
         "titulo": "Gensou Suikoden",
@@ -117,6 +135,36 @@
           }
         ],
         "local_image_path": "imagens_animes\\Suikoden O Anime.jpg"
+      },
+      {
+        "page": "https://www.aniquim.com.br/anime/medaka-kuroiwa-is-impervious-to-my-charms-2a-temporada/15113",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F15113%2Flarge-a538e7434c0c.webp&w=3840&q=75",
+        "time": "12:00",
+        "episodio_atual": "1",
+        "tags_generos": "Comédia, Romance",
+        "titulo": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
+        "titulo_en": "Medaka Kuroiwa is Impervious to My Charms - 2ª Temporada",
+        "titulo_jp": "黒岩メダカに私の可愛いが通じない Season2",
+        "plataformas": [
+          {
+            "nome": "Crunchyroll",
+            "link_streaming": "https://www.crunchyroll.com/pt-br",
+            "icone_svg": "<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" class=\"size-7 rounded-full\"><title>Crunchyroll (BR)</title><rect width=\"100\" height=\"100\" fill=\"#F1E6C6\"></rect><path fill=\"#FF6600\" d=\"M95.861,43.517c-7.059-44.746-67.18-53.838-87.55-13.491c-14.094,28.783,5.422,62.6,37.287,65.569c-0.246,0.138,11.835,0.216,5.657-0.32c-2.384-0.191-5.999-0.995-8.814-1.959C6.051,80.491,6.181,30.216,42.617,17.612c23.974-8.48,50.92,8.586,53.287,33.766c0.096,1.138,0.173,1.413,0.319,1.15C96.493,52.047,96.261,46.285,95.861,43.517z\"></path><path fill=\"#FF6600\" d=\"M88.716,53.078c-8.249,8.928-23.788,3.74-25.163-8.21c-0.951-6.583,3.482-13.149,9.804-15.499C26.439,7.838,3.291,82.524,55.402,89.897C76.571,91.661,93.966,72.754,90.013,52C89.961,51.915,89.377,52.4,88.716,53.078z\"></path></svg>"
+          }
+        ],
+        "local_image_path": "imagens_animes\\Medaka Kuroiwa is Impervious to My Charms - 2ª Temporada.jpg"
+      },
+      {
+        "page": "https://www.aniquim.com.br/anime/getting-shots-on-a-frying-pan/24932",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F24932%2Flarge-e40737e87c28.webp&w=3840&q=75",
+        "time": "13:30",
+        "episodio_atual": "1",
+        "tags_generos": "Slice of Life",
+        "titulo": "Nabe ni Tama wo Ukenagara",
+        "titulo_en": "Getting Shots on a Frying Pan",
+        "titulo_jp": "鍋に弾丸を受けながら",
+        "plataformas": [],
+        "local_image_path": "imagens_animes\\Getting Shots on a Frying Pan.jpg"
       }
     ],
     "Wednesday": [
