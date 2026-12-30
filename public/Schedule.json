@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:30:27.427Z",
+  "updatedAt": "2026-12-30T00:43:30.505Z",
   "schedule": {
     "Monday": [
       {
@@ -58,6 +58,18 @@
       }
     ],
     "Tuesday": [
+      {
+        "page": "https://www.aniquim.com.br/anime/mera-death-the-strange-love-between-me-and-the-reaper/25100",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F25100%2Flarge-88321fb2eb28.webp&w=3840&q=75",
+        "time": "08:00",
+        "episodio_atual": "2",
+        "tags_generos": "Fantasia",
+        "titulo": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+        "titulo_en": "Mera × Death: The Strange Love Between Me and the Reaper",
+        "titulo_jp": "モンスターストライク メラ×デス 死神と僕の異常な恋",
+        "plataformas": [],
+        "local_image_path": "imagens_animes\\Mera × Death The Strange Love Between Me and the Reaper.jpg"
+      },
       {
         "page": "https://www.aniquim.com.br/anime/nia-liston-the-merciless-maiden/4998",
         "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F4998%2Flarge-ab0ffa7c0fcc.webp&w=3840&q=75",
