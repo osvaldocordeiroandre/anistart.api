@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:29:13.862Z",
+  "updatedAt": "2027-01-01T03:33:17.995Z",
   "schedule": {
     "Monday": [
       {
@@ -297,22 +297,58 @@
     ],
     "Thursday": [
       {
-        "page": "https://www.aniquim.com.br/anime/monogatari-series-off-and-monster-season/25085",
-        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F25085%2Flarge-c12d97c12f7d.webp&w=3840&q=75",
-        "time": "10:30",
-        "episodio_atual": "2",
-        "tags_generos": "Comédia, Sobrenatural, Mistério",
-        "titulo": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
-        "titulo_en": "Monogatari Series: Off & Monster Season",
-        "titulo_jp": "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ",
+        "page": "https://www.aniquim.com.br/anime/gacha-girls-corps/25088",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F25088%2Flarge-0b66aef29d37.webp&w=3840&q=75",
+        "time": "09:30",
+        "episodio_atual": "1",
+        "tags_generos": "Ação, Fantasia, Aventura",
+        "titulo": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+        "titulo_en": "Gacha Girls Corps",
+        "titulo_jp": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
+        "plataformas": [
+          {
+            "nome": "Crunchyroll",
+            "link_streaming": "https://www.crunchyroll.com/pt-br/series/GT00355232",
+            "icone_svg": "<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" class=\"size-7 rounded-full\"><title>Crunchyroll (BR)</title><rect width=\"100\" height=\"100\" fill=\"#F1E6C6\"></rect><path fill=\"#FF6600\" d=\"M95.861,43.517c-7.059-44.746-67.18-53.838-87.55-13.491c-14.094,28.783,5.422,62.6,37.287,65.569c-0.246,0.138,11.835,0.216,5.657-0.32c-2.384-0.191-5.999-0.995-8.814-1.959C6.051,80.491,6.181,30.216,42.617,17.612c23.974-8.48,50.92,8.586,53.287,33.766c0.096,1.138,0.173,1.413,0.319,1.15C96.493,52.047,96.261,46.285,95.861,43.517z\"></path><path fill=\"#FF6600\" d=\"M88.716,53.078c-8.249,8.928-23.788,3.74-25.163-8.21c-0.951-6.583,3.482-13.149,9.804-15.499C26.439,7.838,3.291,82.524,55.402,89.897C76.571,91.661,93.966,72.754,90.013,52C89.961,51.915,89.377,52.4,88.716,53.078z\"></path></svg>"
+          }
+        ],
+        "local_image_path": "imagens_animes\\Gacha Girls Corps.jpg"
+      },
+      {
+        "page": "https://www.aniquim.com.br/anime/ms-isshiki-wants-to-know-love/18903",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F18903%2Flarge-d356ac2d09a4.webp&w=3840&q=75",
+        "time": "09:30",
+        "episodio_atual": "1",
+        "tags_generos": "Comédia, Romance",
+        "titulo": "Isshiki-san wa Koi wo Shiritai.",
+        "titulo_en": "Ms. Isshiki Wants to Know Love",
+        "titulo_jp": "一式さんは恋を知りたい。",
+        "plataformas": [
+          {
+            "nome": "Crunchyroll",
+            "link_streaming": "https://www.crunchyroll.com/pt-br/series/GT00392340",
+            "icone_svg": "<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" class=\"size-7 rounded-full\"><title>Crunchyroll (BR)</title><rect width=\"100\" height=\"100\" fill=\"#F1E6C6\"></rect><path fill=\"#FF6600\" d=\"M95.861,43.517c-7.059-44.746-67.18-53.838-87.55-13.491c-14.094,28.783,5.422,62.6,37.287,65.569c-0.246,0.138,11.835,0.216,5.657-0.32c-2.384-0.191-5.999-0.995-8.814-1.959C6.051,80.491,6.181,30.216,42.617,17.612c23.974-8.48,50.92,8.586,53.287,33.766c0.096,1.138,0.173,1.413,0.319,1.15C96.493,52.047,96.261,46.285,95.861,43.517z\"></path><path fill=\"#FF6600\" d=\"M88.716,53.078c-8.249,8.928-23.788,3.74-25.163-8.21c-0.951-6.583,3.482-13.149,9.804-15.499C26.439,7.838,3.291,82.524,55.402,89.897C76.571,91.661,93.966,72.754,90.013,52C89.961,51.915,89.377,52.4,88.716,53.078z\"></path></svg>"
+          }
+        ],
+        "local_image_path": "imagens_animes\\Ms. Isshiki Wants to Know Love.jpg"
+      },
+      {
+        "page": "https://www.aniquim.com.br/anime/tsugumi-project/25011",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F25011%2Flarge-5c590aaabe2c.webp&w=3840&q=75",
+        "time": "11:30",
+        "episodio_atual": "1",
+        "tags_generos": "Ação",
+        "titulo": "Toratsugumi: Tsugumi Project",
+        "titulo_en": "Tsugumi Project",
+        "titulo_jp": "虎鶫 -TSUGUMI PROJECT-",
         "plataformas": [],
-        "local_image_path": "imagens_animes\\Monogatari Series Off & Monster Season.jpg"
+        "local_image_path": "imagens_animes\\Tsugumi Project.jpg"
       },
       {
         "page": "https://www.aniquim.com.br/anime/the-fledgling-demon-lords-starter-shop/24931",
         "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F24931%2Flarge-07efa1b6e24c.webp&w=3840&q=75",
         "time": "11:30",
-        "episodio_atual": "1",
+        "episodio_atual": "2",
         "tags_generos": "Ação, Fantasia, Comédia",
         "titulo": "Sudachi no Maoujou",
         "titulo_en": "The Fledgling Demon Lord's Starter Shop",
@@ -327,10 +363,82 @@
         "local_image_path": "imagens_animes\\The Fledgling Demon Lord's Starter Shop.jpg"
       },
       {
+        "page": "https://www.aniquim.com.br/anime/charisma/10781",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F10781%2Flarge-d252ae6f7c7f.webp&w=3840&q=75",
+        "time": "12:00",
+        "episodio_atual": "1",
+        "tags_generos": "Slice of Life",
+        "titulo": "Charisma",
+        "titulo_en": "Charisma",
+        "titulo_jp": "カリスマ",
+        "plataformas": [],
+        "local_image_path": "imagens_animes\\Charisma.jpg"
+      },
+      {
+        "page": "https://www.aniquim.com.br/anime/living-it-up-in-another-world-until-i-get-bored/25154",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F25154%2Flarge-6280b8f88917.webp&w=3840&q=75",
+        "time": "12:00",
+        "episodio_atual": "1",
+        "tags_generos": "Fantasia, Aventura",
+        "titulo": "Isekai Douraku ni Akitara",
+        "titulo_en": "Living It Up in Another World Until I Get Bored",
+        "titulo_jp": "異世界道楽に飽きたら",
+        "plataformas": [],
+        "local_image_path": "imagens_animes\\Living It Up in Another World Until I Get Bored.jpg"
+      },
+      {
+        "page": "https://www.aniquim.com.br/anime/are-you-a-jirai-girl-chihara-san/8458",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F8458%2Flarge-1543559ef884.webp&w=3840&q=75",
+        "time": "12:30",
+        "episodio_atual": "1",
+        "tags_generos": "Comédia, Romance",
+        "titulo": "Jirai nan desu ka? Chihara-san",
+        "titulo_en": "Are You a Jirai Girl, Chihara-san?",
+        "titulo_jp": "地雷なんですか? 地原さん",
+        "plataformas": [
+          {
+            "nome": "Crunchyroll",
+            "link_streaming": "https://www.crunchyroll.com/pt-br/series/GT00392332",
+            "icone_svg": "<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" class=\"size-7 rounded-full\"><title>Crunchyroll (BR)</title><rect width=\"100\" height=\"100\" fill=\"#F1E6C6\"></rect><path fill=\"#FF6600\" d=\"M95.861,43.517c-7.059-44.746-67.18-53.838-87.55-13.491c-14.094,28.783,5.422,62.6,37.287,65.569c-0.246,0.138,11.835,0.216,5.657-0.32c-2.384-0.191-5.999-0.995-8.814-1.959C6.051,80.491,6.181,30.216,42.617,17.612c23.974-8.48,50.92,8.586,53.287,33.766c0.096,1.138,0.173,1.413,0.319,1.15C96.493,52.047,96.261,46.285,95.861,43.517z\"></path><path fill=\"#FF6600\" d=\"M88.716,53.078c-8.249,8.928-23.788,3.74-25.163-8.21c-0.951-6.583,3.482-13.149,9.804-15.499C26.439,7.838,3.291,82.524,55.402,89.897C76.571,91.661,93.966,72.754,90.013,52C89.961,51.915,89.377,52.4,88.716,53.078z\"></path></svg>"
+          }
+        ],
+        "local_image_path": "imagens_animes\\Are You a Jirai Girl, Chihara-san.jpg"
+      },
+      {
+        "page": "https://www.aniquim.com.br/anime/otherworldly-munchkin-lets-speedrun-the-dungeon-with-only-1-hp/12388",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F12388%2Flarge-5dc723b544af.webp&w=3840&q=75",
+        "time": "12:30",
+        "episodio_atual": "1",
+        "tags_generos": "Ação, Fantasia, Aventura",
+        "titulo": "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+        "titulo_en": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+        "titulo_jp": "異世界マンチキン ーHP1のままで最強最速ダンジョン攻略ー",
+        "plataformas": [
+          {
+            "nome": "Crunchyroll",
+            "link_streaming": "https://www.crunchyroll.com/pt-br/series/GT00334356",
+            "icone_svg": "<svg width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" class=\"size-7 rounded-full\"><title>Crunchyroll (BR)</title><rect width=\"100\" height=\"100\" fill=\"#F1E6C6\"></rect><path fill=\"#FF6600\" d=\"M95.861,43.517c-7.059-44.746-67.18-53.838-87.55-13.491c-14.094,28.783,5.422,62.6,37.287,65.569c-0.246,0.138,11.835,0.216,5.657-0.32c-2.384-0.191-5.999-0.995-8.814-1.959C6.051,80.491,6.181,30.216,42.617,17.612c23.974-8.48,50.92,8.586,53.287,33.766c0.096,1.138,0.173,1.413,0.319,1.15C96.493,52.047,96.261,46.285,95.861,43.517z\"></path><path fill=\"#FF6600\" d=\"M88.716,53.078c-8.249,8.928-23.788,3.74-25.163-8.21c-0.951-6.583,3.482-13.149,9.804-15.499C26.439,7.838,3.291,82.524,55.402,89.897C76.571,91.661,93.966,72.754,90.013,52C89.961,51.915,89.377,52.4,88.716,53.078z\"></path></svg>"
+          }
+        ],
+        "local_image_path": "imagens_animes\\Otherworldly Munchkin Let's Speedrun the Dungeon with Only 1 HP!.jpg"
+      },
+      {
+        "page": "https://www.aniquim.com.br/anime/aoharu-once-more/25060",
+        "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F25060%2Flarge-e999175fc495.webp&w=3840&q=75",
+        "time": "14:00",
+        "episodio_atual": "1",
+        "tags_generos": "Romance",
+        "titulo": "Aoharu Once More",
+        "titulo_en": "Aoharu Once More",
+        "titulo_jp": "アオハル・ワンスモア",
+        "plataformas": [],
+        "local_image_path": "imagens_animes\\Aoharu Once More.jpg"
+      },
+      {
         "page": "https://www.aniquim.com.br/anime/welsh-and-shedar/25067",
         "image_url": "/_next/image?url=https%3A%2F%2Fassets.aniquim.com.br%2Fanimes%2F25067%2Flarge-c3267277e845.webp&w=3840&q=75",
         "time": "16:00",
-        "episodio_atual": "10",
+        "episodio_atual": "11",
         "tags_generos": "Fantasia",
         "titulo": "Aoki Denshou Welsh & Shedar",
         "titulo_en": "Welsh & Shedar",
